@@ -1,0 +1,818 @@
+[
+    {
+        "id": "63020964-9a72-4d95-9aab-2d7a723bee28",
+        "seller_name": "ABHIRAM R HEGDE",
+        "seller_phone": "9900186602",
+        "title": "Higher Engineering Mathematics",
+        "author": "B S Grewal",
+        "subject": "Mathematics",
+        "price": 579.0,
+        "quantity": 1,
+        "description": "The book is well maintained with a little  markings or underlines.. Very useful for students interested in higher mathematics.",
+        "images": [
+            "uploads\\35446a4e-a104-4071-b90a-39f4c5ba3596.jpg",
+            "uploads\\9a010d21-72b6-4357-99df-d132c80c4dfd.jpg",
+            "uploads\\9aaa85bd-88f7-4f86-97d7-64a6667c8657.jpg"
+        ]
+    },
+    {
+        "id": "5ca786e3-a50b-47d6-af72-dac20b648f04",
+        "seller_name": "Rohan Shetty #699",
+        "seller_phone": "9479092940",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 200.0,
+        "quantity": 3,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Boys Hostel Block B, Room 425.",
+        "images": [
+            "uploads\\f3aca106-ec0c-46ff-8560-bf700504e7d8.jpg",
+            "uploads\\4886d5cb-0b66-42e2-ad83-bd40bab43c41.jpg",
+            "uploads\\444b1b21-da11-4adb-ade6-61aa3c9f1cfa.jpg"
+        ]
+    },
+    {
+        "id": "f8e79bc2-19ea-4eeb-97f4-f97e756d914e",
+        "seller_name": "Divya Nair #457",
+        "seller_phone": "7273358702",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 400.0,
+        "quantity": 3,
+        "description": "Latest edition, all pages intact. Pickup at Campus Quarters, Room 331.",
+        "images": [
+            "uploads\\a82e6923-93c6-448a-ae64-e79ec86d195c.jpg",
+            "uploads\\3aba5ea4-9802-4237-a7d4-1caed1509b66.jpg",
+            "uploads\\fee90c52-a58c-4006-932a-9fd9ce8998e3.jpg"
+        ]
+    },
+    {
+        "id": "1e0c28a7-c4fc-4ed1-844a-c9febff7c552",
+        "seller_name": "Aarav Patel #805",
+        "seller_phone": "7206414732",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 500.0,
+        "quantity": 3,
+        "description": "Includes solved practice problems. Pickup at Campus Quarters, Room 164.",
+        "images": [
+            "uploads\\82b8a54a-87b4-47e4-88e4-d113428d2838.jpg",
+            "uploads\\038b0bb6-c07b-43d1-b7f7-208acd24ec80.jpg",
+            "uploads\\7aa87557-0f0e-46b1-8eb7-b28bef9d3c7a.jpg"
+        ]
+    },
+    {
+        "id": "eead6cb7-8414-44c2-9056-efa172e68cc3",
+        "seller_name": "Ananya Kamat #161",
+        "seller_phone": "8352331690",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Boys Hostel Block B, Room 389.",
+        "images": [
+            "uploads\\1a21a51a-83b9-4c95-9a69-cb768764ece1.jpg",
+            "uploads\\a31d08a8-abc1-4047-bd73-92ee0b1dba63.jpg",
+            "uploads\\eae5e1e3-74e5-447d-a3d1-76556500de0b.jpg"
+        ]
+    },
+    {
+        "id": "2d257094-be4c-4d86-a323-f8de24a268fc",
+        "seller_name": "Kavya Bhat #816",
+        "seller_phone": "8971861675",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 150.0,
+        "quantity": 3,
+        "description": "Latest edition, all pages intact. Pickup at Boys Hostel Block B, Room 322.",
+        "images": [
+            "uploads\\a14fa561-164b-4ff1-844b-baf79f6fce85.jpg",
+            "uploads\\7afdb9b1-fcbc-4ea3-81d9-6fef1147227a.jpg",
+            "uploads\\e813452d-b3fd-4964-afa2-d01bac7e5254.jpg"
+        ]
+    },
+    {
+        "id": "7a17d20f-b794-46dc-8ee1-60bfc9458329",
+        "seller_name": "Rishabh Rao #106",
+        "seller_phone": "9901847517",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Student Enclave, Room 212.",
+        "images": [
+            "uploads\\b53411b4-8d26-4b24-8501-0925dda3d59f.jpg",
+            "uploads\\4a7b1efa-8a4b-4c8a-b1e7-3312b480dfda.jpg",
+            "uploads\\cff5dcfc-d424-41ce-9a02-3445d262ea09.jpg"
+        ]
+    },
+    {
+        "id": "123abff9-7e4b-416c-adf4-dc763b74a173",
+        "seller_name": "Sneha Patel #401",
+        "seller_phone": "9935644664",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Boys Hostel Block B, Room 438.",
+        "images": [
+            "uploads\\83387540-d65b-4ebd-86ec-42de88f7f49a.jpg",
+            "uploads\\42324636-38d1-49af-a458-23d1d1e428f5.jpg",
+            "uploads\\48a507ae-c5e2-41ad-965d-ca47c624c90f.jpg"
+        ]
+    },
+    {
+        "id": "6290be74-b834-452c-be4a-911a7bd4a0df",
+        "seller_name": "Pranav Verma #873",
+        "seller_phone": "9652909597",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 200.0,
+        "quantity": 3,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at PG Residence - Main Road, Room 241.",
+        "images": [
+            "uploads\\6e5c90f5-7eab-432e-aaeb-22d44589b66b.jpg",
+            "uploads\\930881a5-8301-433f-a15a-f8639df8944f.jpg",
+            "uploads\\81df827b-834c-4953-8807-11045f374b59.jpg"
+        ]
+    },
+    {
+        "id": "fc27f6d0-a51c-4838-bff1-84fba6d045e5",
+        "seller_name": "Varun Iyer #899",
+        "seller_phone": "9219301576",
+        "title": "Data Structures and Algorithms",
+        "author": "Thomas H. Cormen",
+        "subject": "Computer Science",
+        "price": 300.0,
+        "quantity": 3,
+        "description": "Good condition, cover slightly worn. Pickup at Girls Hostel Wing 1, Room 394.",
+        "images": [
+            "uploads\\9041b3d3-339f-4aa3-8be9-283d3a1141b4.jpg",
+            "uploads\\ddcf3068-b617-4c31-83af-d66cde1ad129.jpg",
+            "uploads\\a47d1976-9f0b-42e2-baf4-c8c15620b9cf.jpg"
+        ]
+    },
+    {
+        "id": "cf18ce12-f7cc-45fd-9b32-88538ad26efd",
+        "seller_name": "Nandini Shetty #587",
+        "seller_phone": "9624591671",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 150.0,
+        "quantity": 3,
+        "description": "Well kept, no torn pages. Pickup at Boys Hostel Block A, Room 284.",
+        "images": [
+            "uploads\\41bdbab7-cd19-41ce-b288-62d5e21aa953.jpg",
+            "uploads\\83e0e993-70a0-489f-8aea-57cafae594b4.jpg",
+            "uploads\\f2ce3c6f-8ff6-4c24-8344-ff88a96343e5.jpg"
+        ]
+    },
+    {
+        "id": "beabb535-a5f6-4ca7-933a-5771ca5020f3",
+        "seller_name": "Anjali Menon #657",
+        "seller_phone": "8382029535",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 500.0,
+        "quantity": 2,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Boys Hostel Block A, Room 296.",
+        "images": [
+            "uploads\\be3ba9d3-ed03-4f40-abb3-72e427fd432a.jpg",
+            "uploads\\eed3855d-48d7-49e2-a0c6-e20e8952dcd1.jpg",
+            "uploads\\c4ac78f9-9dc0-4230-a1d8-b1dde1470075.jpg"
+        ]
+    },
+    {
+        "id": "3b784d45-343c-4abb-a252-e4e9cfcbd4b8",
+        "seller_name": "Ananya Rao #808",
+        "seller_phone": "8204078988",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 150.0,
+        "quantity": 2,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Boys Hostel Block A, Room 150.",
+        "images": [
+            "uploads\\d598974b-ea2d-4003-89a8-49bd23fd69e4.jpg",
+            "uploads\\b49cbc66-d2df-4e7c-ba77-b5da5a7021b1.jpg",
+            "uploads\\1c17b7f8-f16f-4413-8ef6-e2747c202e1f.jpg"
+        ]
+    },
+    {
+        "id": "a75ca3fb-5c99-4191-98bd-cf1f4a34f8dd",
+        "seller_name": "Siddharth Patel #867",
+        "seller_phone": "8311875277",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 500.0,
+        "quantity": 3,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Boys Hostel Block A, Room 427.",
+        "images": [
+            "uploads\\0f80f087-c75e-4a3f-ad1b-b9155e1836de.jpg",
+            "uploads\\5d591713-d6b5-409b-bc7b-2eb2c5e29615.jpg",
+            "uploads\\ce7fad3d-8209-4528-bf72-72d13991b1ba.jpg"
+        ]
+    },
+    {
+        "id": "0f761ad0-b05a-4467-891e-022df8674d24",
+        "seller_name": "Aarav Iyer #861",
+        "seller_phone": "9166548780",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 200.0,
+        "quantity": 1,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Girls Hostel Wing 1, Room 320.",
+        "images": [
+            "uploads\\f9dfbd6a-c9ac-4e41-9eec-ed426fedd24b.jpg",
+            "uploads\\91597cd0-bf8f-4947-9b4e-71e599423e26.jpg",
+            "uploads\\68912e2d-ba19-4cde-a3f5-c42e3e959f6f.jpg"
+        ]
+    },
+    {
+        "id": "eeb87795-fae5-46cd-9954-a7b067e6e91e",
+        "seller_name": "Varun Reddy #428",
+        "seller_phone": "7160209915",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 200.0,
+        "quantity": 1,
+        "description": "Latest edition, all pages intact. Pickup at PG Residence - Main Road, Room 200.",
+        "images": [
+            "uploads\\8e94c49f-2598-4574-9073-8ed782dd252d.jpg",
+            "uploads\\e609c441-2a2f-4b23-9cff-557e4213378e.jpg",
+            "uploads\\d17c2fd0-c33a-4d91-9dd0-41bcfe5066d5.jpg"
+        ]
+    },
+    {
+        "id": "6b9c2e1e-482d-4561-b3bc-c606209dd663",
+        "seller_name": "Manish Hegde #90",
+        "seller_phone": "8287716321",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Girls Hostel Wing 1, Room 256.",
+        "images": [
+            "uploads\\411cd1fe-16cb-4197-a07a-bda772580218.jpg",
+            "uploads\\d76692fe-370c-4e47-b2f3-fe49fb8bc8b0.jpg",
+            "uploads\\272a2a05-90de-47c0-9756-b1a16822dd30.jpg"
+        ]
+    },
+    {
+        "id": "aa45312b-c826-4e2a-ad1e-689c74537bc7",
+        "seller_name": "Varun Verma #643",
+        "seller_phone": "7328032645",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 500.0,
+        "quantity": 3,
+        "description": "Well kept, no torn pages. Pickup at PG Residence - Main Road, Room 334.",
+        "images": [
+            "uploads\\17338164-d420-40d0-a5ae-216fc9ffe4e1.jpg",
+            "uploads\\e9c0175f-b7af-4a93-9171-74809fa19ec2.jpg",
+            "uploads\\c989c527-25b0-4bbe-9dda-810239f3c252.jpg"
+        ]
+    },
+    {
+        "id": "8e657521-1fb8-449e-a37c-d31fcad741da",
+        "seller_name": "Aditya Sharma #610",
+        "seller_phone": "7909058883",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 500.0,
+        "quantity": 2,
+        "description": "Latest edition, all pages intact. Pickup at PG Residence - Main Road, Room 321.",
+        "images": [
+            "uploads\\88989a51-e548-48a1-9292-5b68a3ded47a.jpg",
+            "uploads\\75c72223-87d7-43a6-a171-03573447e6af.jpg",
+            "uploads\\01d07950-62c2-41eb-94bc-6ea32fe08b66.jpg"
+        ]
+    },
+    {
+        "id": "83044893-185f-41a8-9ec5-12207a8db2cd",
+        "seller_name": "Tanvi Desai #283",
+        "seller_phone": "9158052823",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 300.0,
+        "quantity": 2,
+        "description": "Latest edition, all pages intact. Pickup at PG Residence - Main Road, Room 138.",
+        "images": [
+            "uploads\\79a3c326-82a4-4338-a27d-2ee021f8c739.jpg",
+            "uploads\\c554cdce-a627-4b05-80b8-cdee08978d67.jpg",
+            "uploads\\fc5b2c78-a666-42ab-8119-7b2a67292747.jpg"
+        ]
+    },
+    {
+        "id": "cc7c15b0-1368-4a3a-b211-95b59bd89e51",
+        "seller_name": "Shruti Desai #92",
+        "seller_phone": "7757499041",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Campus Quarters, Room 313.",
+        "images": [
+            "uploads\\0fae84a7-0dda-47f8-9f9c-b22314807f10.jpg",
+            "uploads\\651e203c-d084-47cd-a185-6daec3e2d639.jpg",
+            "uploads\\4c1a1a05-c8fc-407a-a8b8-e0c509b123e3.jpg"
+        ]
+    },
+    {
+        "id": "09c6aed3-31f4-4529-8e91-a39e9efaf5da",
+        "seller_name": "Aditya Joshi #991",
+        "seller_phone": "7805300020",
+        "title": "Data Structures and Algorithms",
+        "author": "Thomas H. Cormen",
+        "subject": "Computer Science",
+        "price": 500.0,
+        "quantity": 3,
+        "description": "Good condition, cover slightly worn. Pickup at Boys Hostel Block A, Room 446.",
+        "images": [
+            "uploads\\e12bb4b9-327c-4f76-8166-567d9502509f.jpg",
+            "uploads\\f634f6b5-30ab-4b4f-8b95-d5973fa99d36.jpg",
+            "uploads\\dfc910e1-b901-442f-98ad-346d9dd7fe50.jpg"
+        ]
+    },
+    {
+        "id": "08d6ed12-3686-483b-898b-4d4c593e07c6",
+        "seller_name": "Neha Shetty #12",
+        "seller_phone": "8870886796",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 200.0,
+        "quantity": 3,
+        "description": "Latest edition, all pages intact. Pickup at Boys Hostel Block A, Room 427.",
+        "images": [
+            "uploads\\b16ff340-fd17-4d75-a48a-521153855af8.jpg",
+            "uploads\\d333d045-b7d5-4216-a2fc-13d5b67c1b69.jpg",
+            "uploads\\0a08c871-2e37-4313-8725-f294508cc5db.jpg"
+        ]
+    },
+    {
+        "id": "4adf0afa-e568-4106-892c-a0e6a4ce2f9c",
+        "seller_name": "Vikram Desai #156",
+        "seller_phone": "8699037183",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 150.0,
+        "quantity": 3,
+        "description": "Includes solved practice problems. Pickup at Girls Hostel Wing 1, Room 116.",
+        "images": [
+            "uploads\\a4828e01-8417-49c9-87cd-1c0747673e64.jpg",
+            "uploads\\50db705d-2729-48e8-ac07-e7f9cb3eb552.jpg",
+            "uploads\\3c2a3cb1-15a0-4c45-8d2f-550c6323d0d3.jpg"
+        ]
+    },
+    {
+        "id": "03f8decd-c908-43bd-8f3d-7bf69dd066b1",
+        "seller_name": "Harsh Desai #597",
+        "seller_phone": "9938039938",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 150.0,
+        "quantity": 1,
+        "description": "Well kept, no torn pages. Pickup at Boys Hostel Block A, Room 156.",
+        "images": [
+            "uploads\\8be93724-43f5-4ae3-8553-696553118864.jpg",
+            "uploads\\0d252477-247c-46d4-b89d-1be923dab319.jpg",
+            "uploads\\3cdd441e-5415-4b3a-b217-97428323c6a8.jpg"
+        ]
+    },
+    {
+        "id": "7d27bfd5-989c-4328-8c20-49e104287281",
+        "seller_name": "Karthik Reddy #328",
+        "seller_phone": "7969640675",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 150.0,
+        "quantity": 2,
+        "description": "Includes solved practice problems. Pickup at Campus Quarters, Room 104.",
+        "images": [
+            "uploads\\beb95637-18f9-4a58-bcda-d9075da6f817.jpg",
+            "uploads\\1d0c3715-bf90-45d8-8495-eef026274f0a.jpg",
+            "uploads\\7bf94db0-0493-44e7-af3e-337240f5f461.jpg"
+        ]
+    },
+    {
+        "id": "5fe2a8a6-82dc-430b-abf6-0e7f301e42fa",
+        "seller_name": "Meera Kulkarni #532",
+        "seller_phone": "9245097681",
+        "title": "Data Structures and Algorithms",
+        "author": "Thomas H. Cormen",
+        "subject": "Computer Science",
+        "price": 300.0,
+        "quantity": 1,
+        "description": "Good condition, cover slightly worn. Pickup at Boys Hostel Block B, Room 120.",
+        "images": [
+            "uploads\\bbceb9ac-6697-4170-999d-3091997aefee.jpg",
+            "uploads\\5e1238ce-f872-4f43-b6ce-39cb1f963f7f.jpg",
+            "uploads\\3f6cb87c-ab01-4cd4-938f-8eee9051f40e.jpg"
+        ]
+    },
+    {
+        "id": "8ddd189f-3f02-4f4e-bbcc-0a002beef451",
+        "seller_name": "Manish Kulkarni #569",
+        "seller_phone": "8647513784",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Latest edition, all pages intact. Pickup at Boys Hostel Block B, Room 322.",
+        "images": [
+            "uploads\\383731a2-b418-4c7f-b811-88c31a4313e5.jpg",
+            "uploads\\6de034bb-95ec-40aa-ba60-bd5f25067d0c.jpg",
+            "uploads\\87e95e9e-36f9-4f24-92cd-379125e632b9.jpg"
+        ]
+    },
+    {
+        "id": "92ddfc2c-452c-46a9-b645-ab60002a683b",
+        "seller_name": "Tanvi Rao #410",
+        "seller_phone": "7514338391",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 300.0,
+        "quantity": 3,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Campus Quarters, Room 416.",
+        "images": [
+            "uploads\\f5440e35-81a7-48fd-9cb7-d5b2b47828f6.jpg",
+            "uploads\\f031c7ec-285d-49c4-a07d-5fb11f274901.jpg",
+            "uploads\\8184d389-4524-4a82-b094-42db8af932a0.jpg"
+        ]
+    },
+    {
+        "id": "0450b6b9-007a-4b10-b418-8d39e7fa72c6",
+        "seller_name": "Aditya Nair #16",
+        "seller_phone": "8687356237",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 200.0,
+        "quantity": 1,
+        "description": "Well kept, no torn pages. Pickup at Campus Quarters, Room 410.",
+        "images": [
+            "uploads\\69330846-c46d-466d-9da9-7992e52c6bcf.jpg",
+            "uploads\\f7b1dbbf-cd33-4918-8dac-8892dfbec568.jpg",
+            "uploads\\7b6596a4-dbf7-44fc-a232-018a7736a8d6.jpg"
+        ]
+    },
+    {
+        "id": "f0d107af-9357-4bf9-8218-bcb77a739ad4",
+        "seller_name": "Nikhil Desai #184",
+        "seller_phone": "9728062356",
+        "title": "Data Structures and Algorithms",
+        "author": "Thomas H. Cormen",
+        "subject": "Computer Science",
+        "price": 250.0,
+        "quantity": 2,
+        "description": "Good condition, cover slightly worn. Pickup at PG Residence - Main Road, Room 376.",
+        "images": [
+            "uploads\\a16fe184-197b-4808-8001-7a50312ea5d4.jpg",
+            "uploads\\dfd68efa-6b4d-4b74-bedb-a669e356de1b.jpg",
+            "uploads\\b7e26e08-420e-417e-a81d-fef0ea9ae2fe.jpg"
+        ]
+    },
+    {
+        "id": "9aac4f53-c02a-41c0-9313-db1a692e3346",
+        "seller_name": "Sneha Kamat #74",
+        "seller_phone": "8380349660",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Ideal for first-year lab and theory prep. Pickup at PG Residence - Main Road, Room 138.",
+        "images": [
+            "uploads\\9c1fd810-2fc9-4314-b70d-17ef7ff4c024.jpg",
+            "uploads\\9883b9c7-eace-4c3d-a2f6-b034a3bbd146.jpg",
+            "uploads\\b36255ea-ddd4-47ce-bf88-61729f6c6a9c.jpg"
+        ]
+    },
+    {
+        "id": "38131e15-2acd-4a81-917e-c93fb4da5c10",
+        "seller_name": "Rohan Joshi #220",
+        "seller_phone": "7250102762",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Latest edition, all pages intact. Pickup at Boys Hostel Block B, Room 189.",
+        "images": [
+            "uploads\\b4715278-6d58-4d2e-b488-332cafc02799.jpg",
+            "uploads\\c9c4b5d7-b17a-4fe2-912e-febc942fe452.jpg",
+            "uploads\\ba80ea6f-b510-4445-a30b-1feb9ec89ebd.jpg"
+        ]
+    },
+    {
+        "id": "fc36ceac-1bf5-4147-afa7-39f999566a84",
+        "seller_name": "Aarav Desai #922",
+        "seller_phone": "7836857206",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 300.0,
+        "quantity": 1,
+        "description": "Ideal for first-year lab and theory prep. Pickup at PG Residence - Main Road, Room 253.",
+        "images": [
+            "uploads\\1b1cb31b-e022-4d3e-9027-667455b0f1c5.jpg",
+            "uploads\\a1496664-d7da-466d-9d43-e6d7c2b81696.jpg",
+            "uploads\\364ce00b-0a43-482b-942f-396b9e80401f.jpg"
+        ]
+    },
+    {
+        "id": "d792fb7a-7c09-48d5-b014-6d5c7c451fe0",
+        "seller_name": "Aarav Nair #381",
+        "seller_phone": "8562640163",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 300.0,
+        "quantity": 3,
+        "description": "Includes solved practice problems. Pickup at Boys Hostel Block B, Room 372.",
+        "images": [
+            "uploads\\ce6f99bd-3873-4874-97ab-ad97bf7b5b04.jpg",
+            "uploads\\22c733eb-2196-4b56-b4c5-81ec909e8133.jpg",
+            "uploads\\56850238-88e8-4651-9514-330bb20eec99.jpg"
+        ]
+    },
+    {
+        "id": "2e060315-1d01-4ac9-8d0e-bc20e6fc6425",
+        "seller_name": "Varun Sharma #116",
+        "seller_phone": "8463826656",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 150.0,
+        "quantity": 2,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Boys Hostel Block A, Room 319.",
+        "images": [
+            "uploads\\aba25c22-c908-437b-ad78-6d40488a9f87.jpg",
+            "uploads\\06cbb5ff-a0a9-4efd-b0fd-955fdc0f3e92.jpg",
+            "uploads\\69c81109-0b2f-4c04-b89f-512102447801.jpg"
+        ]
+    },
+    {
+        "id": "75a60633-a78f-4bf9-bf42-bd891ccaa23e",
+        "seller_name": "Neha Iyer #576",
+        "seller_phone": "7501583727",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Well kept, no torn pages. Pickup at Boys Hostel Block B, Room 303.",
+        "images": [
+            "uploads\\01ee26e0-bb14-4138-9036-926b3a6bb2a0.jpg",
+            "uploads\\52e258c8-e34e-4974-87cb-d0b958aeef6d.jpg",
+            "uploads\\cc0aca10-4cb6-41dd-8aab-c1ccd66d8984.jpg"
+        ]
+    },
+    {
+        "id": "1363a1d4-17dd-4be4-8398-71a2d2f6d80e",
+        "seller_name": "Shruti Nair #26",
+        "seller_phone": "9139571361",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 400.0,
+        "quantity": 2,
+        "description": "Includes solved practice problems. Pickup at Boys Hostel Block B, Room 216.",
+        "images": [
+            "uploads\\202b0372-bc6d-4c3f-94f8-e64508639455.jpg",
+            "uploads\\11b41a03-65d8-46c5-9e04-8bfd2eb3ad9e.jpg",
+            "uploads\\30cfa925-4b15-4486-acee-419833d29b9e.jpg"
+        ]
+    },
+    {
+        "id": "f3a80e80-04c1-48fa-95d1-b0419347a459",
+        "seller_name": "Meera Nair #340",
+        "seller_phone": "7757075424",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Includes solved practice problems. Pickup at Boys Hostel Block A, Room 335.",
+        "images": [
+            "uploads\\ade4a033-a846-4c8e-be7b-9c9506445018.jpg",
+            "uploads\\83deb474-21d3-4427-b5be-2a05d00c223a.jpg",
+            "uploads\\c8535010-acc7-422c-91b3-1ff491f6298b.jpg"
+        ]
+    },
+    {
+        "id": "64693f57-5c91-4336-8d9e-228e1b1de375",
+        "seller_name": "Aditya Shetty #391",
+        "seller_phone": "7772658978",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 150.0,
+        "quantity": 3,
+        "description": "Well kept, no torn pages. Pickup at Student Enclave, Room 317.",
+        "images": [
+            "uploads\\1aa46813-2ceb-4927-a629-61b122177832.jpg",
+            "uploads\\ae386ea9-86b6-44fd-a204-63c878fa7087.jpg",
+            "uploads\\bba49a16-625f-429a-8155-b2f922d336fd.jpg"
+        ]
+    },
+    {
+        "id": "9c81558b-f0e0-4397-943c-f017b1137483",
+        "seller_name": "Anjali Desai #809",
+        "seller_phone": "9629901721",
+        "title": "Physics for Engineers",
+        "author": "Halliday & Resnick",
+        "subject": "Physics",
+        "price": 150.0,
+        "quantity": 1,
+        "description": "Ideal for first-year lab and theory prep. Pickup at Boys Hostel Block B, Room 242.",
+        "images": [
+            "uploads\\3cac7b20-c878-4272-99a7-d93e9173c377.jpg",
+            "uploads\\726106f4-d93b-4658-a08e-9307e2b15bc9.jpg",
+            "uploads\\0d010488-4b42-4fbd-bb0d-c237ed6455eb.jpg"
+        ]
+    },
+    {
+        "id": "0adafbd0-44ef-4820-8141-887f9baf6a1e",
+        "seller_name": "Rishabh Verma #541",
+        "seller_phone": "7773630559",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Includes solved practice problems. Pickup at Campus Quarters, Room 197.",
+        "images": [
+            "uploads\\9479f83c-d5c6-4069-bb5b-4a386b943f93.jpg",
+            "uploads\\fe9dd4ec-d8a7-498c-8e74-1a21d06fa717.jpg",
+            "uploads\\d2dc11ac-0324-4b2a-845c-e99a89f806c9.jpg"
+        ]
+    },
+    {
+        "id": "d512cc71-f304-4c67-87d5-eaff73a7166f",
+        "seller_name": "Siddharth Verma #39",
+        "seller_phone": "9165710790",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 400.0,
+        "quantity": 2,
+        "description": "Well kept, no torn pages. Pickup at Student Enclave, Room 314.",
+        "images": [
+            "uploads\\a25fe891-64a4-42bd-bcb0-17813426c7cd.jpg",
+            "uploads\\37e72453-8bea-4d42-8d10-b479e775e007.jpg",
+            "uploads\\67009ce7-82f8-4d77-a237-8ed5f3a24023.jpg"
+        ]
+    },
+    {
+        "id": "405f7d72-a3ef-4c64-aa00-4ea0a4d16031",
+        "seller_name": "Aarav Reddy #242",
+        "seller_phone": "8803442917",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 250.0,
+        "quantity": 1,
+        "description": "Includes solved practice problems. Pickup at Boys Hostel Block A, Room 353.",
+        "images": [
+            "uploads\\21aed001-15fe-4963-9d8c-ea37f1f6dfa4.jpg",
+            "uploads\\ca917db6-5b5c-4611-a757-99ba753c6398.jpg",
+            "uploads\\e6869954-185b-4d1e-a62f-d8010d6eef32.jpg"
+        ]
+    },
+    {
+        "id": "412486db-fca7-48af-8e57-993306701073",
+        "seller_name": "Anjali Kulkarni #341",
+        "seller_phone": "7973628431",
+        "title": "Operating System Concepts",
+        "author": "Abraham Silberschatz",
+        "subject": "Operating Systems",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Latest edition, all pages intact. Pickup at PG Residence - Main Road, Room 332.",
+        "images": [
+            "uploads\\ea383ca7-430f-4da5-8dd7-26a1def3a977.jpg",
+            "uploads\\0b38aa83-3706-4568-9ebb-10280f1fb2e7.jpg",
+            "uploads\\d1838238-7918-4e85-a24d-0fd7ae922233.jpg"
+        ]
+    },
+    {
+        "id": "74d92ade-9bc3-4d31-8460-bab804a75346",
+        "seller_name": "Harsh Reddy #326",
+        "seller_phone": "8997767102",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 200.0,
+        "quantity": 3,
+        "description": "Includes solved practice problems. Pickup at PG Residence - Main Road, Room 203.",
+        "images": [
+            "uploads\\54877e85-a2a5-42b3-846b-5ec784d0ac2d.jpg",
+            "uploads\\112eef44-708f-42cd-bc19-42888054dee5.jpg",
+            "uploads\\9b80e5df-084b-4efa-85bd-b2c1eb33a397.jpg"
+        ]
+    },
+    {
+        "id": "a27b9bc1-b4e6-4b1f-9599-5d0aded8acbf",
+        "seller_name": "Pranav Shetty #325",
+        "seller_phone": "9334003749",
+        "title": "Digital Logic Design",
+        "author": "Morris Mano",
+        "subject": "Electronics",
+        "price": 200.0,
+        "quantity": 3,
+        "description": "Includes solved practice problems. Pickup at Girls Hostel Wing 1, Room 368.",
+        "images": [
+            "uploads\\65320526-99e1-4f9a-92a8-58d887117465.jpg",
+            "uploads\\f4a57321-0856-4e27-87f1-06354ee92832.jpg",
+            "uploads\\9736c37b-7fc9-4cdc-8357-e7e7b4c24f16.jpg"
+        ]
+    },
+    {
+        "id": "4eef9b73-1c8a-4eb4-af65-bbe7995ad1f3",
+        "seller_name": "Vikram Menon #229",
+        "seller_phone": "7448289923",
+        "title": "Engineering Mathematics I",
+        "author": "B.S. Grewal",
+        "subject": "Mathematics",
+        "price": 200.0,
+        "quantity": 2,
+        "description": "Clean pages, minor pencil markings on chapter 3. Pickup at Campus Quarters, Room 306.",
+        "images": [
+            "uploads\\5292f812-95c4-4959-9277-6c78024b4a8c.jpg",
+            "uploads\\c4bbdacc-3815-4d07-b943-264fabc2fa25.jpg",
+            "uploads\\d3008cb7-37b5-4972-874e-80119d31a253.jpg"
+        ]
+    },
+    {
+        "id": "695ced04-4006-4cf9-af4d-05a1dfab3526",
+        "seller_name": "Tanvi Joshi #897",
+        "seller_phone": "9935340981",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "Well kept, no torn pages. Pickup at PG Residence - Main Road, Room 296.",
+        "images": [
+            "uploads\\1f5c355f-c877-43af-a596-eda003d42b42.jpg",
+            "uploads\\69196b2c-e3bb-4baa-9a6a-eaaae03342b3.jpg",
+            "uploads\\49f14619-65d5-481d-8064-18aff8eb5a37.jpg"
+        ]
+    },
+    {
+        "id": "59c88112-d8d9-4bfd-86b6-8383de1d5d2f",
+        "seller_name": "Ananya Gowda #202",
+        "seller_phone": "9309595928",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 200.0,
+        "quantity": 2,
+        "description": "Well kept, no torn pages. Pickup at Boys Hostel Block A, Room 287.",
+        "images": [
+            "uploads\\157346cc-a8ed-4494-bd90-4f24c892cf7a.jpg",
+            "uploads\\687bd9b7-235d-4847-ac5e-ecddf77203ae.jpg",
+            "uploads\\1c9c6594-b106-48ca-b54e-4fd66d59628c.jpg"
+        ]
+    },
+    {
+        "id": "7970e8d4-94aa-4c43-8ccc-726a9340a44a",
+        "seller_name": "Aditya Hegde #82",
+        "seller_phone": "9333575704",
+        "title": "Database System Concepts",
+        "author": "Henry F. Korth",
+        "subject": "Databases",
+        "price": 400.0,
+        "quantity": 2,
+        "description": "Well kept, no torn pages. Pickup at Boys Hostel Block A, Room 202.",
+        "images": [
+            "uploads\\ed7ee27f-3693-4588-a152-ea245d72034e.jpg",
+            "uploads\\edb7a20f-2613-458b-9ba6-33523bab4687.jpg",
+            "uploads\\08bccc12-e951-4040-95dd-29851c803c10.jpg"
+        ]
+    }
+]
