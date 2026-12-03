@@ -7,7 +7,7 @@
         "author": "B S Grewal",
         "subject": "Mathematics",
         "price": 579.0,
-        "quantity": 1,
+        "quantity": 0,
         "description": "The book is well maintained with a little  markings or underlines.. Very useful for students interested in higher mathematics.",
         "images": [
             "uploads\\35446a4e-a104-4071-b90a-39f4c5ba3596.jpg",
@@ -813,6 +813,38 @@
             "uploads\\ed7ee27f-3693-4588-a152-ea245d72034e.jpg",
             "uploads\\edb7a20f-2613-458b-9ba6-33523bab4687.jpg",
             "uploads\\08bccc12-e951-4040-95dd-29851c803c10.jpg"
+        ]
+    },
+    {
+        "id": "ae3d702e-65e6-4129-a142-92d3e08de0df",
+        "seller_name": "ABHIRAM R HEGDE",
+        "seller_phone": "9900186602",
+        "title": "newton laws",
+        "author": "newton",
+        "subject": "physics",
+        "price": 500.0,
+        "quantity": 1,
+        "description": "a good book ",
+        "images": [
+            "uploads\\0d4926a0-ed17-4deb-b226-0b64b1466012.jpg",
+            "uploads\\2370b8de-9016-442a-a20b-a525592b37d4.jpg",
+            "uploads\\bd3bce33-c0d1-455f-981c-61d0823d7c02.jpg"
+        ]
+    },
+    {
+        "id": "b4eb7612-d9d6-44aa-a82b-5a74b9748aaa",
+        "seller_name": "ABHIRAM R HEGDE",
+        "seller_phone": "9900186602",
+        "title": "HIGHER ENGINEERING MATHEMATICS",
+        "author": "BS GREWAL",
+        "subject": "MATHEMATICS",
+        "price": 529.0,
+        "quantity": 1,
+        "description": "Book is well maintained and not torn anywhere",
+        "images": [
+            "uploads\\804fd591-868a-4c36-bf34-d60653bd75aa.jpg",
+            "uploads\\cef0e0b6-6323-44dc-beb1-9d5135fddb78.jpg",
+            "uploads\\466d7424-f18d-415c-9fa4-e7b461867f07.jpg"
         ]
     }
 ]

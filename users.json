@@ -9038,5 +9038,37 @@
         "studies": "2nd pu",
         "college": "bmsce",
         "role": "buyer"
+    },
+    {
+        "name": "ABHIRAM R HEGDE",
+        "phone": "8374583989",
+        "address": "Hdbdh",
+        "studies": "1st sem engineering",
+        "college": "BMSIT",
+        "role": "buyer"
+    },
+    {
+        "name": "ABHIRAM R HEGDE",
+        "phone": "9900186602",
+        "address": "Hdbdh",
+        "studies": "2nd pu",
+        "college": "bmsit",
+        "role": "buyer"
+    },
+    {
+        "name": "abhay bajpai",
+        "phone": "6306317300",
+        "address": "bmsce hostel",
+        "studies": "engineering",
+        "college": "bmsce",
+        "role": "buyer"
+    },
+    {
+        "name": "ABHIRAM R HEGDE",
+        "phone": "8374583989",
+        "address": "Hdbdh",
+        "studies": "2nd pu",
+        "college": "bmsce",
+        "role": "buyer"
     }
 ]
