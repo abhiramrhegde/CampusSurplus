@@ -3,7 +3,20 @@ import uuid
 from pathlib import Path
 import streamlit as st
 import database as db
-
+def resolve_book_image(img_path):
+    if not img_path:
+        return None
+    clean_str = str(img_path).replace("\\", "/")
+    p = Path(clean_str)
+    candidates = [
+        p,
+        db.BASE_DIR / p,
+        db.UPLOADS_DIR / p.name,
+    ]
+    for candidate in candidates:
+        if candidate.is_file():
+            return str(candidate)
+    return None
 # Initialize database files and uploads folder
 db.init_db()
 
@@ -95,8 +108,11 @@ elif st.session_state.role == "buyer":
         for book in available_books:
             col_img, col_info = st.columns([1, 2])
             with col_img:
-                if book.get("images") and len(book["images"]) > 0:
-                    st.image(book["images"][0], width=150)
+                img_file = resolve_book_image(book["images"][0]) if book.get("images") else None
+                if img_file:
+                    st.image(img_file, width=150)
+                else:
+                    st.caption("No image available")
             with col_info:
                 st.markdown(f"### {book['title']}")
                 st.write(f"**Author:** {book['author']}")
@@ -116,11 +132,18 @@ elif st.session_state.role == "buyer":
             
             # Display all uploaded photos
             st.markdown("**Book Photos:**")
-            cols = st.columns(len(b["images"]))
-            for idx, img_path in enumerate(b["images"]):
-                with cols[idx]:
-                    st.image(img_path, use_container_width=True)
-                    
+            images = b.get("images") or []
+            if images:
+                cols = st.columns(len(images))
+                for idx, img_path in enumerate(images):
+                    with cols[idx]:
+                        resolved = resolve_book_image(img_path)
+                        if resolved:
+                            st.image(resolved, use_container_width=True)
+                        else:
+                            st.caption("Missing photo")
+            else:
+                st.caption("No photos available")
             st.write(f"**Author:** {b['author']}")
             st.write(f"**Subject:** {b['subject']}")
             st.write(f"**Price:** ₹{b['price']}")
